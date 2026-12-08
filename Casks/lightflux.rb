@@ -4,13 +4,11 @@ cask "lightflux" do
 
   on_arm do
     sha256 "21b42db3e882cf3cd3a88ac3084a0343515e1ef7670d4faa3bd7f56a20e8c37e"
-    url "https://github.com/little1d/LightFlux/releases/download/desktop-v1.1.8/LightFlux_1.1.8_aarch64.dmg",
-        verified: "github.com/little1d/LightFlux/"
+    url "https://github.com/little1d/LightFlux/releases/download/desktop-v#{version}/LightFlux_#{version}_aarch64.dmg"
   end
   on_intel do
     sha256 "17d37c6628db5d1699f7e8daaa86be0452b6d42ad916c7e295714b64b0755c7e"
-    url "https://github.com/little1d/LightFlux/releases/download/desktop-v1.1.8/LightFlux_1.1.8_x64.dmg",
-        verified: "github.com/little1d/LightFlux/"
+    url "https://github.com/little1d/LightFlux/releases/download/desktop-v#{version}/LightFlux_#{version}_x64.dmg"
   end
 
   name "LightFlux"
